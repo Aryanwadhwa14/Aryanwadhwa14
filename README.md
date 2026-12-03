@@ -4,9 +4,7 @@
 - I'm a **final year CS grad** who's passionate about building.
 - Yes I am into research papers that blow my cognitive ability to think even louder.
 - Currently also looking for open roles in Full stack, ML and or in any domain (Yes, **I DON'T LIMIT MYSELF** with a role), so if you are a founder or a hiring manager who's reading my git profile and also not just looking for a dev which can simply do the given tasks lined up but can actually think, reciprocate with more energy and build smarter - hit me up!
-
----
-         
+---      
 # Connect with me :               
      
  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-wadhwa-073727252/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/aryan70283) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aryanwadhwa911@gmail.com) [![Medium](https://img.shields.io/badge/Medium-000000?logo=medium&logoColor=white)](https://medium.com/@aryanwadhwa2005)
@@ -27,7 +25,6 @@
 | **Cloud & DevOps** | <img src="https://img.shields.io/badge/AWS-FF9900?style=flat&logoColor=white" height="24"/> <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white" height="24"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" height="24"/> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" height="24"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" height="24"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" height="24"/> <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white" height="24"/> |
 | **Developer Tools** | <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" height="24"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" height="24"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" height="24"/> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" height="24"/> <img src="https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white" height="24"/> |
 
----
 ## Projects  
 🔹 [**Quant System**](https://github.com/Aryanwadhwa14/Trading_Engine) – Currently working on this - algo based quant trading engine which would take trades on any market - currently figuring out the Risk management and Markov chains prediction 
 - Context: Basically, how it can work on real market and convert trading strategies into actual trades.
@@ -38,5 +35,5 @@
 
 🔹 [**Bolt2.0**](https://github.com/Aryanwadhwa14/Bolt2.0) – *AI Website Maker* → Generate full-stack Next.js apps from prompts, instantly production-ready.  
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=Aryanwadhwa14)
 ---
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=Aryanwadhwa14)
