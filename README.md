@@ -33,7 +33,9 @@
 
 🔹 [**Deep Packet Inspection**](https://github.com/Aryanwadhwa14/Deep-Packet-Analyzer) – C++ deep packet inspection engine with TLS/SNI parsing, flow tracking, rule-based filtering, and scalable multi-threaded architecture.
 
-🔹 [**Bolt2.0**](https://github.com/Aryanwadhwa14/Bolt2.0) – *AI Website Maker* → Generate full-stack Next.js apps from prompts, instantly production-ready.
+### Publications
+
+- [**Addressing Memory Limitations in LLM-based AI Agents**](https://www.researchgate.net/publication/403730098_Addressing_Memory_Limitations_in_LLM_based_AI_agents) — [ResearchGate](https://www.researchgate.net/publication/403730098_Addressing_Memory_Limitations_in_LLM_based_AI_agents)
 
 ---
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=Aryanwadhwa14)
